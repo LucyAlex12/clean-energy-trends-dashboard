@@ -1,0 +1,17 @@
+year,region,renewable_share,emissions_intensity,grid_reliability
+2021,North,22,460,71
+2022,North,27,421,75
+2023,North,31,395,78
+2024,North,38,350,83
+2021,South,15,510,68
+2022,South,19,488,69
+2023,South,26,442,73
+2024,South,34,390,79
+2021,East,29,410,76
+2022,East,35,370,80
+2023,East,41,330,84
+2024,East,48,290,88
+2021,West,18,530,64
+2022,West,24,496,69
+2023,West,30,455,74
+2024,West,39,382,81
